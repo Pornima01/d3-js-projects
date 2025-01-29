@@ -2,11 +2,23 @@
 @tailwind components;
 @tailwind utilities;
 
-html,
+/* html,
 body {
   @apply bg-white dark:bg-gray-950;
 
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
   }
+} */
+
+.chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f4f8;
+}
+svg {
+  border: 1px solid #ccc;
+  border-radius: 8px;
 }
